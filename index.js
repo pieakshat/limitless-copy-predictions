@@ -1,5 +1,4 @@
-
-
+require('dotenv').config();
 const axios = require('axios');
 
 const url = 'https://api.limitless.exchange/leaderboard/all-time?metric=points&page=1&limit=10&season=SEASON2';
@@ -44,7 +43,7 @@ async function fetchTransactionsForAddress(address, ctfAddress) {
             page: 1,
             offset: 1000,
             sort: 'desc',
-            apikey: process.env.ETHERSCAN_API_KEY || '' // Set ETHERSCAN_API_KEY environment variable or replace with your key
+            apikey: process.env.ETHERSCAN_API_KEY || 'U5H1KSUR7FCPJ73K6CCN3YTN9X993YBIMN' // Set ETHERSCAN_API_KEY environment variable or replace with your key
         };
 
         const response = await axios.get(ETHERSCAN_V2_API_URL, { params });
